@@ -2,6 +2,10 @@
 
 Lets Claude look up a contact in your sheet and add a new one. It has two tools and no way to edit or delete a row.
 
+![Six steps: list the tools, search, add a contact, refuse a duplicate, refuse a formula, search again](docs/demo.gif)
+
+Recorded output from a real run of `demo.py`, drawn as slides ([42 second video](docs/demo.mp4)).
+
 | Tool | What it does |
 |---|---|
 | `search_contacts` | Finds contacts by name, email, or company (up to 20, plus the total) |
